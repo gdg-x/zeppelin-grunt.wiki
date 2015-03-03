@@ -42,6 +42,8 @@ All sections' variables are moved to corresponding folders. **You can find them 
 ```
    app/_data/[lang]/[page]/[section].yml
 ```
+Or use [this tables](https://github.com/gdg-x/zeppelin-grunt/wiki/Pages'-sections-and-corresponding-data-files).
+
 For instance, variables of *hero section*:
 ```
 heroImage: "hero.jpg"
