@@ -1,6 +1,7 @@
 ## Google Analytics
 File: `app/_data/[lang]/general/basic.yml`
-Variable
+
+Variable:
 ```
 googleAnalyticsTrackingId: ""
 ```
@@ -8,7 +9,8 @@ googleAnalyticsTrackingId: ""
 
 ## Google WebTools
 File: `app/_data/[lang]/general/basic.yml`
-Variable
+
+Variable:
 ```
 webtoolsSiteVerification: ""
 ```
@@ -16,7 +18,8 @@ webtoolsSiteVerification: ""
 
 ## Disqus
 File: `app/_data/[lang]/general/basic.yml`
-Variable
+
+Variable:
 ```
 disqusShortName: ""
 ```
@@ -24,7 +27,8 @@ disqusShortName: ""
 
 ## Tweetledee (Twitter feed)
 File: `app/_data/[lang]/index/twitter-feed.yml`
-Variable
+
+Variable:
 ```
 feed: ""
 ```
@@ -36,7 +40,8 @@ feed: ""
 
 ## MailChimp (Subscribe form)
 File: `app/_data/[lang]/index/subscribe.yml`
-Variable
+
+Variable:
 ```
 action: ""
 ```
