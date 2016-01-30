@@ -1,5 +1,5 @@
 ##Welcome to the Project Zeppelin-Grunt wiki!
- - [Migration from the original project](https://github.com/gdg-x/zeppelin-grunt/wiki/Migration-from-original-project)
+ - [Migration from the original project](https://github.com/gdg-x/zeppelin-grunt/wiki/Migration-from-the-original-project)
  - [Pages' sections and corresponding data files](https://github.com/gdg-x/zeppelin-grunt/wiki/Pages'-sections-and-corresponding-data-files)
  - [Jekyll setting & i18n](https://github.com/gdg-x/zeppelin-grunt/wiki/Jekyll-setting-&-i18n)
  - [Third Party Services](https://github.com/gdg-x/zeppelin-grunt/wiki/Third-Party-Services)
